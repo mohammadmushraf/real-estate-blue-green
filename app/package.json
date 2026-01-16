@@ -1,0 +1,10 @@
+{
+  "name": "dubai-real-estate-service",
+  "version": "1.0.0",
+  "description": "Intermediate real estate website for DevOps Blue-Green deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
+
